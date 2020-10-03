@@ -1,5 +1,6 @@
 Welcome to the BigData wiki!
 
+# 範例:
  - 140.116.163.132    
  - 172.20.105.101:2222    
  - gec015    
