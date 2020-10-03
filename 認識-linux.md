@@ -2,9 +2,9 @@ Welcome to the BigData wiki!
 
 # 範例帳號 :
  - 140.116.163.132  (遠程網關)  
- - 172.20.105.101:2222  (
- - gec015  (
- - FW3AFS3CAN  (
+ - 172.20.105.101:2222  (putty Host Name IP:172.20.105.101 ; port: 2222)
+ - gec015  (login)
+ - FW3AFS3CAN  (passwd)
 
 # 認識 Linux 伺服器
 
