@@ -17,7 +17,7 @@ Welcome to the BigData wiki!
 
 
 
-# OLAP & BI(商業智慧)
+# OLAP & BI (商業智慧)
 
  - data source 
 
