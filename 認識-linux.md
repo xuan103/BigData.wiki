@@ -26,7 +26,7 @@ https://goo.gl/FSDv2n
  - gec015  (login)
  - FW3AFS3CAN  (passwd)
 
- -  VPN 步驟
+# VPN 步驟
 
     - 下載 > yes 同意 > VPN only > next ... > finish .
 
@@ -36,7 +36,7 @@ https://goo.gl/FSDv2n
 
     - 若練習完後須 `中斷連線` 才可連至外網.
 
- - SSH 連線 – 取得 Terminal
+# SSH 連線 – 取得 Terminal
 
     - 打開 putty 
 
