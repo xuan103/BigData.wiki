@@ -4,11 +4,11 @@ Welcome to the BigData wiki!
 
  - 早期的 Linux 伺服器主機
 
-    - 早期的 Linux 伺服器會接著很多個螢幕與鍵盤, 每個螢幕上面都會有一個終端機(terminal), 我們可以透過鍵盤輸入命令，將任務交給伺服器運算, 最後將結果顯示在螢幕上面
+    - 早期的 Linux 伺服器會接著很多個螢幕與鍵盤, 每個螢幕上面都會有一個終端機 (terminal), 我們可以透過鍵盤輸入命令，將任務交給伺服器運算, 最後將結果顯示在螢幕上面
 
  - 如今的 Linux 伺服器主機
 
-    - 現在的 Linux 伺服器除了透過實體線來取得終端機(terminal)之外, 還能使用個人電腦、手機甚至平板,透過網路連接 Linux 伺服器.
+    - 現在的 Linux 伺服器除了透過實體線來取得終端機 (terminal) 之外, 還能使用個人電腦、手機甚至平板, 透過網路連接 Linux 伺服器.
 
 # 遠端金象盃 Linux 伺服器
 
@@ -21,8 +21,9 @@ https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe
 https://goo.gl/FSDv2n
 
 # 範例帳號 :
+
  - 140.116.163.132  (遠程網關)  
- - 172.20.105.101:2222  (putty Host Name IP:172.20.105.101 ; port: 2222)
+ - 172.20.105.101:2222  (Host Name & port)
  - gec015  (login)
  - FW3AFS3CAN  (passwd)
 
@@ -30,7 +31,7 @@ https://goo.gl/FSDv2n
 
     - 下載 > yes 同意 > VPN only > next ... > finish .
 
-    - 桌面盾牌圖示 > 遠程訪問 > 配置VPN > 設定連接名 > 遠程網關: 140.116.163.132 > 認證: 保存登錄名 > 用戶名: gec015 > 應用 > 關閉 .
+    - 桌面盾牌圖示 > 遠程訪問 > 配置 VPN > 設定連接名 > 遠程網關: 140.116.163.132 > 認證: 保存登錄名 > 用戶名: gec015 > 應用 > 關閉 .
 
     - 登陸: 密碼:FW3AFS3CAN > 連接 .
 
@@ -51,17 +52,21 @@ https://goo.gl/FSDv2n
     - gec015@zeppelin:~$
 
         - gec015: 使用者名稱
+
         - zeppelin: 主機名稱
+
         - ~: 目前所在目錄
 
 # 查詢使用者名稱
 
 - 查詢目前的使用者名稱
+
 $ `whoami`
     
     gec015
     
  - 查詢目前的主機名稱
+
 $ `hostname`
     
     zeppelin
@@ -94,7 +99,7 @@ $ `cd /`
 
 $ `cd ~`
     
-    gec029@zeppelin:~$
+    gec015@zeppelin:~$
     
 - 切換到上一頁
 
@@ -111,7 +116,7 @@ $ `cd`
  - 查看當前目錄位置
 $ `pwd`
     
-    /home/gec015  <-- 家目錄原來是根目錄下面的 home 資料夾中的 gec029 資料夾
+    /home/gec015  <-- 家目錄原來是根目錄下面的 home 資料夾中的 gec015 資料夾
     
 ## 練習(1)
     
@@ -174,12 +179,12 @@ gec015@zeppelin:~$ `ll`
 在家目錄建立 wk 資料夾
 
 在 wk 資料夾中建立 data 資料夾、image 資料夾
-
-tree ~/wk
-/home/gec029/wk
-├── data
-└── image
-
+    
+    tree ~/wk
+    /home/gec015/wk
+    ├── data
+    └── image
+    
 # 建立與編輯檔案 
 
  - 請使用 cd 命令切換目錄到 ~/wk/data 資料夾
@@ -202,7 +207,7 @@ $ `nano mydata.txt`
 
 $ `ll`
     
-    -rw-rw-r-- 1 gec029 gec029   11 10月  2 14:56 mydata.txt
+    -rw-rw-r-- 1 gec015 gec015   11 10月  2 14:56 mydata.txt
     
 # 查看檔案內容
 
