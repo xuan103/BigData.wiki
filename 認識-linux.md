@@ -1,11 +1,5 @@
 Welcome to the BigData wiki!
 
-# 範例帳號 :
- - 140.116.163.132  (遠程網關)  
- - 172.20.105.101:2222  (putty Host Name IP:172.20.105.101 ; port: 2222)
- - gec015  (login)
- - FW3AFS3CAN  (passwd)
-
 # 認識 Linux 伺服器
 
  - 早期的 Linux 伺服器主機
@@ -20,24 +14,35 @@ Welcome to the BigData wiki!
 
 # 事前準備
 
- - Putty ( SSH 遠端連接工具 )
+ - Putty ( SSH 遠端連接工具 ) :
 https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe
 
- - FortClient ( VPN 工具 )
+ - FortClient ( VPN 工具 ) :
 https://goo.gl/FSDv2n
 
+# 範例帳號 :
+ - 140.116.163.132  (遠程網關)  
+ - 172.20.105.101:2222  (putty Host Name IP:172.20.105.101 ; port: 2222)
+ - gec015  (login)
+ - FW3AFS3CAN  (passwd)
 
- -  VPN 
+ -  VPN 步驟
 
+    - 下載 > yes 同意 > VPN only > next ... > finish .
 
+    - 桌面盾牌圖示 > 遠程訪問 > 配置VPN > 設定連接名 > 遠程網關: 140.116.163.132 > 認證: 保存登錄名 > 用戶名: gec015 > 應用 > 關閉 .
 
+    - 登陸: 密碼:FW3AFS3CAN > 連接 .
 
-
+    - 若練習完後須 `中斷連線` 才可連至外網.
 
  - SSH 連線 – 取得 Terminal
 
+    - 打開 putty 
 
+    - Host Name (or IP address): 172.20.105.101
 
+    - port: 2222
 
 # Linux 基礎命令
 
